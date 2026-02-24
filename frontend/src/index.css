@@ -1,0 +1,68 @@
+.crud-table {
+  border: 1px solid black;
+}
+table,
+th,
+td {
+  border: 1px solid black;
+}
+table {
+  border-collapse: collapse;
+}
+th,
+td {
+  padding: 15px;
+}
+th {
+  background-color: #333;
+  color: whitesmoke;
+}
+.table-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.action-icons {
+  padding: 10px;
+  margin-left: 10px;
+}
+.edit {
+  margin-right: 16px;
+}
+/* form */
+form {
+  width: 350px;
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin: 50px auto;
+  box-shadow: 0 0 10px gray;
+}
+form h2 {
+  text-align: center;
+}
+.input-group {
+  margin-bottom: 15px;
+  margin: 20px;
+}
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+button {
+  width: 90%;
+  padding: 10px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-left: 30px;
+}
